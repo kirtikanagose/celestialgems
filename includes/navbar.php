@@ -5,7 +5,6 @@
         <i class="bi bi-gem" style="font-size:1.75rem; color:var(--primary);"></i>
         CelestialGems
       </a>
-      <link rel="stylesheet" href="/css/style.css">
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
         <span class="navbar-toggler-icon"></span>
       </button>
